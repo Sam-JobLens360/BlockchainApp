@@ -1,5 +1,10 @@
 # Building a Blockchain in C# with .NET: A Complete Guide
 
+[![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![Language](https://img.shields.io/badge/Language-C%23-178600?logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![Status](https://img.shields.io/badge/Status-Experimental-orange)](https://github.com/Sam-JobLens360/ParanoidCli)
+[![Visibility](https://img.shields.io/badge/Repo-Public-success)](https://github.com/Sam-JobLens360/ParanoidCli)
+
 Blockchain can seem complex, but at its core, it’s just data, cryptography, and consensus stitched together. The best way to learn it? Build one. In this guide, we’ll walk through creating a simple blockchain in C# with .NET—covering blocks, hashing, and basic validation. From AMELA team’s experience building blockchain solutions, starting small like this gives developers the clarity to see how real systems work and when to use them.
 
 ## What is Blockchain?
